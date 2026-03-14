@@ -1,0 +1,359 @@
+﻿{
+  "generatedAt": "2026-02-27T22:27:26.177Z",
+  "appDir": "src/app/(app)",
+  "totalRoutes": 33,
+  "routes": [
+    {
+      "route": "/arribo",
+      "segments": [
+        "arribo"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/arribo/page.jsx"
+      }
+    },
+    {
+      "route": "/arribo/asignacion",
+      "segments": [
+        "arribo",
+        "asignacion"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/arribo/asignacion/page.jsx"
+      }
+    },
+    {
+      "route": "/arribo/camiones",
+      "segments": [
+        "arribo",
+        "camiones"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/arribo/camiones/page.jsx"
+      }
+    },
+    {
+      "route": "/arribo/personas",
+      "segments": [
+        "arribo",
+        "personas"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/arribo/personas/page.jsx"
+      }
+    },
+    {
+      "route": "/arribo/reportes",
+      "segments": [
+        "arribo",
+        "reportes"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/arribo/reportes/page.jsx"
+      }
+    },
+    {
+      "route": "/arribo/resumen",
+      "segments": [
+        "arribo",
+        "resumen"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/arribo/resumen/page.jsx"
+      }
+    },
+    {
+      "route": "/bajas",
+      "segments": [
+        "bajas"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/bajas/page.jsx"
+      }
+    },
+    {
+      "route": "/bajas/buscador",
+      "segments": [
+        "bajas",
+        "buscador"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/bajas/buscador/page.jsx"
+      }
+    },
+    {
+      "route": "/bajas/reportes",
+      "segments": [
+        "bajas",
+        "reportes"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/bajas/reportes/page.jsx"
+      }
+    },
+    {
+      "route": "/campamento",
+      "segments": [
+        "campamento"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/campamento/page.jsx"
+      }
+    },
+    {
+      "route": "/campamento/reportes",
+      "segments": [
+        "campamento",
+        "reportes"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/campamento/reportes/page.jsx"
+      }
+    },
+    {
+      "route": "/colchonetas",
+      "segments": [
+        "colchonetas"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/colchonetas/page.jsx"
+      }
+    },
+    {
+      "route": "/colchonetas/reportes",
+      "segments": [
+        "colchonetas",
+        "reportes"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/colchonetas/reportes/page.jsx"
+      }
+    },
+    {
+      "route": "/contratistas",
+      "segments": [
+        "contratistas"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/contratistas/page.jsx"
+      }
+    },
+    {
+      "route": "/contratistas/comisiones",
+      "segments": [
+        "contratistas",
+        "comisiones"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/contratistas/comisiones/page.jsx"
+      }
+    },
+    {
+      "route": "/contratistas/costos",
+      "segments": [
+        "contratistas",
+        "costos"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/contratistas/costos/page.jsx"
+      }
+    },
+    {
+      "route": "/contratistas/reportes",
+      "segments": [
+        "contratistas",
+        "reportes"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/contratistas/reportes/page.jsx"
+      }
+    },
+    {
+      "route": "/debug/seed-rooms",
+      "segments": [
+        "debug",
+        "seed-rooms"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/debug/seed-rooms/page.jsx"
+      }
+    },
+    {
+      "route": "/dias-trabajados",
+      "segments": [
+        "dias-trabajados"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/dias-trabajados/page.jsx"
+      }
+    },
+    {
+      "route": "/dias-trabajados/alertas",
+      "segments": [
+        "dias-trabajados",
+        "alertas"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/dias-trabajados/alertas/page.jsx"
+      }
+    },
+    {
+      "route": "/dias-trabajados/buscador",
+      "segments": [
+        "dias-trabajados",
+        "buscador"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/dias-trabajados/buscador/page.jsx"
+      }
+    },
+    {
+      "route": "/dias-trabajados/reportes",
+      "segments": [
+        "dias-trabajados",
+        "reportes"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/dias-trabajados/reportes/page.jsx"
+      }
+    },
+    {
+      "route": "/expedientes",
+      "segments": [
+        "expedientes"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/expedientes/page.jsx"
+      }
+    },
+    {
+      "route": "/expedientes/[employeeId]",
+      "segments": [
+        "expedientes",
+        "[employeeId]"
+      ],
+      "dynamic": true,
+      "files": {
+        "page.jsx": "src/app/(app)/expedientes/[employeeId]/page.jsx"
+      }
+    },
+    {
+      "route": "/expedientes/programas",
+      "segments": [
+        "expedientes",
+        "programas"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/expedientes/programas/page.jsx"
+      }
+    },
+    {
+      "route": "/expedientes/reportes",
+      "segments": [
+        "expedientes",
+        "reportes"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/expedientes/reportes/page.jsx"
+      }
+    },
+    {
+      "route": "/inicio",
+      "segments": [],
+      "dynamic": false,
+      "files": {
+        "layout.jsx": "src/app/(app)/layout.jsx"
+      }
+    },
+    {
+      "route": "/inicio",
+      "segments": [
+        "inicio"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/inicio/page.jsx"
+      }
+    },
+    {
+      "route": "/inicio/reportes",
+      "segments": [
+        "inicio",
+        "reportes"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/inicio/reportes/page.jsx"
+      }
+    },
+    {
+      "route": "/planeacion",
+      "segments": [
+        "planeacion"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/planeacion/page.jsx"
+      }
+    },
+    {
+      "route": "/planeacion/reportes",
+      "segments": [
+        "planeacion",
+        "reportes"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/planeacion/reportes/page.jsx"
+      }
+    },
+    {
+      "route": "/planeacion/requisiciones",
+      "segments": [
+        "planeacion",
+        "requisiciones"
+      ],
+      "dynamic": false,
+      "files": {
+        "page.jsx": "src/app/(app)/planeacion/requisiciones/page.jsx"
+      }
+    },
+    {
+      "route": "/planeacion/requisiciones/[reqId]",
+      "segments": [
+        "planeacion",
+        "requisiciones",
+        "[reqId]"
+      ],
+      "dynamic": true,
+      "files": {
+        "page.jsx": "src/app/(app)/planeacion/requisiciones/[reqId]/page.jsx"
+      }
+    }
+  ]
+}

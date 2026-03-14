@@ -1,0 +1,373 @@
+﻿{
+  "generatedAt": "2026-02-27T23:01:05.682Z",
+  "filesScanned": 61,
+  "filesWithFirestoreUsage": 27,
+  "items": [
+    {
+      "file": "src/app/(app)/arribo/asignacion/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"trucks\")",
+        "collection(db, \"seasons\", sid, \"contractors\")",
+        "collection(db, \"seasons\", sid, \"rooms\")",
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", sid, \"trucks\")",
+        "collection(db, \"seasons\", sid, \"trucks\", truckId, \"people\")",
+        "collection(db, \"seasons\", sid, \"trucks\", selectedTruckId, \"people\")",
+        "collection(db, \"seasons\", sid, \"trucks\", selectedTruckId, \"people\")",
+        "doc(db, \"seasons\"",
+        "orderBy(",
+        "orderBy(",
+        "orderBy(",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/arribo/camiones/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"trucks\")",
+        "collection(db, \"seasons\", sid, \"requisitions\")",
+        "collection(db, \"seasons\", sid, \"contractors\")",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "orderBy(",
+        "orderBy(",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/arribo/personas/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"contractors\")",
+        "collection(db, \"seasons\", sid, \"rooms\")",
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "orderBy(",
+        "orderBy(",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/arribo/reportes/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"trucks\")",
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", sid, \"trucks\", truckId, \"people\")",
+        "orderBy(",
+        "orderBy(",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/arribo/resumen/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"trucks\")",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/bajas/buscador/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"bajas\")",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/bajas/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", sid, \"workdays\")",
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", sid, \"bajas\")",
+        "collection(db, \"seasons\", sid, \"returnTrucks\")",
+        "collection(db, \"seasons\", sid, \"returnTrucks\", truckRef.id, \"people\")",
+        "collection(db, \"seasons\", sid, \"bajas\")",
+        "doc(db, \"seasons\"",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "limit(",
+        "limit(",
+        "limit(",
+        "limit("
+      ]
+    },
+    {
+      "file": "src/app/(app)/bajas/reportes/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"bajas\")",
+        "collection(db, \"seasons\", sid, \"returnTrucks\")",
+        "collection(db, \"seasons\", sid, \"returnTrucks\", truckId, \"people\")",
+        "where(",
+        "where(",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/campamento/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", seasonId, \"campRooms\")"
+      ]
+    },
+    {
+      "file": "src/app/(app)/colchonetas/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"trucks\")",
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", sid, \"trucks\", truckId, \"people\")",
+        "collection(db, \"seasons\", sid, \"mattresses\")",
+        "doc(db, \"seasons\"",
+        "orderBy(",
+        "orderBy(",
+        "orderBy(",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/colchonetas/reportes/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"trucks\")",
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", sid, \"mattresses\")",
+        "collection(db, \"seasons\", sid, \"trucks\", truckId, \"people\")",
+        "orderBy(",
+        "orderBy(",
+        "orderBy(",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/contratistas/comisiones/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"workweeks\")",
+        "collection(db, \"seasons\", sid, \"workweeks\", weekId, \"entries\")",
+        "collection(db, \"seasons\", sid, \"commissionWeeks\", weekId, \"contractors\")",
+        "collection(db, \"seasons\", sid, \"commissionWeeks\", selectedWeekId, \"contractors\")",
+        "collection(db, \"seasons\", sid, \"commissionWeeks\", wid, \"contractors\")",
+        "doc(db, \"users\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(\r\n            db,\r\n            \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/contratistas/costos/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"arrivals\")",
+        "doc(db, \"seasons\"",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/contratistas/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"contractors\")",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/contratistas/reportes/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"workweeks\")",
+        "collection(db, \"seasons\", sid, \"workweeks\", wk, \"entries\")",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/debug/seed-rooms/page.jsx",
+      "hits": [
+        "doc(db, \"seasons\""
+      ]
+    },
+    {
+      "file": "src/app/(app)/dias-trabajados/alertas/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", sid, \"workdays\")",
+        "collection(db, \"seasons\", sid, \"workdays\")",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "orderBy(",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/dias-trabajados/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", sid, \"workweeks\")",
+        "collection(db, \"seasons\", sid, \"workweeks\", selectedWeekId, \"entries\")",
+        "collection(db, \"seasons\", sid, \"workers\")",
+        "collection(db, \"seasons\", sid, \"workweeks\", weekId, \"entries\")",
+        "collection(db, \"seasons\", sid, \"workweeks\", weekId, \"entries\")",
+        "collection(db, \"seasons\", sid, \"workdays\")",
+        "collection(db, \"seasons\", sid, \"workdays\")",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "orderBy(",
+        "orderBy(",
+        "orderBy(",
+        "orderBy(",
+        "orderBy(",
+        "limit(",
+        "limit("
+      ]
+    },
+    {
+      "file": "src/app/(app)/dias-trabajados/reportes/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", sid, \"workdays\")",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/inicio/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", seasonId, \"campRooms\")"
+      ]
+    },
+    {
+      "file": "src/app/(app)/planeacion/requisiciones/page.jsx",
+      "hits": [
+        "collection(db, \"seasons\", sid, \"requisitions\")",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "orderBy("
+      ]
+    },
+    {
+      "file": "src/app/(app)/planeacion/requisiciones/[reqId]/page.jsx",
+      "hits": [
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\""
+      ]
+    },
+    {
+      "file": "src/contexts/AuthContext.jsx",
+      "hits": [
+        "doc(db, \"users\""
+      ]
+    },
+    {
+      "file": "src/lib/campamentoOps.js",
+      "hits": [
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\""
+      ]
+    },
+    {
+      "file": "src/lib/expedientes.helpers.js",
+      "hits": [
+        "collection(db, \"seasons\", seasonId, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", seasonId, \"trucks\")",
+        "collection(db, \"seasons\", seasonId, \"trucks\", truckId, \"people\")",
+        "collection(db, \"seasons\", seasonId, \"peopleIndex\")",
+        "collection(db, \"seasons\", seasonId, \"arrivalsPeople\")",
+        "collection(db, \"seasons\", seasonId, \"bajas\")",
+        "collection(db, \"seasons\", seasonId, \"workdays\")",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "orderBy(",
+        "orderBy(",
+        "orderBy(",
+        "orderBy(",
+        "limit(",
+        "limit(",
+        "limit(",
+        "limit(",
+        "limit(",
+        "limit(",
+        "limit("
+      ]
+    },
+    {
+      "file": "src/lib/expedientesNotes.js",
+      "hits": [
+        "collectionGroup(\"notes\")",
+        "collection(db, \"people\", String(employeeId), \"notes\")",
+        "collection(db, \"people\", String(employeeId), \"notes\")",
+        "doc(db, \"people\"",
+        "where(",
+        "where(",
+        "where(",
+        "where(",
+        "orderBy(",
+        "orderBy(",
+        "orderBy(",
+        "limit(",
+        "limit("
+      ]
+    },
+    {
+      "file": "src/lib/expedientesPrograms.js",
+      "hits": [
+        "collection(db, \"programs\")",
+        "collection(db, \"seasons\", String(seasonId), \"programEnrollments\")",
+        "doc(db, \"programs\"",
+        "doc(db, \"seasons\"",
+        "doc(db, \"seasons\"",
+        "where(",
+        "orderBy(",
+        "limit(",
+        "limit("
+      ]
+    }
+  ]
+}

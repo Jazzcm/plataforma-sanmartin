@@ -1,26 +1,219 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root{
+  --bay-yellow:#F4B400;
+  --bay-black:#111111;
+  --bay-white:#FFFFFF;
+
+  --text:#1F1F1F;
+  --text2:#4B5563;
+  --border:#E5E7EB;
+  --bg2:#F9FAFB;
+
+  --primary:#2563EB;
+  --primary-hover:#1D4ED8;
+
+  --success:#16A34A;
+  --success-hover:#15803D;
+
+  --warn:#EA580C;
+  --warn-hover:#C2410C;
+
+  --danger:#DC2626;
+  --danger-hover:#B91C1C;
+
+  --radius:14px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html, body { height: 100%; }
+body{
+  margin:0;
+  color: var(--text);
+  background: var(--bay-white);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+*{ box-sizing:border-box; }
+
+/* Card */
+.card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.06);
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Buttons (base) */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+
+  /* IMPORTANTE: que se adapte al texto */
+  white-space: nowrap;
+
+  padding:10px 14px;
+  border-radius: var(--radius);
+  font-size:14px;
+  font-weight:800;
+
+  border:1px solid var(--border);
+  background:#fff;
+  color:var(--text);
+
+  cursor:pointer;
+  transition: background .15s ease, color .15s ease, opacity .15s ease, border-color .15s ease, transform .05s ease;
+  user-select:none;
+}
+.btn:active{ transform: translateY(1px); }
+.btn:disabled{
+  opacity:.6;
+  cursor:not-allowed;
+}
+
+/* Primary (azul) */
+.btn-primary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  white-space: nowrap;
+
+  padding:10px 14px;
+  border-radius: var(--radius);
+
+  border:1px solid transparent;
+  background: var(--primary);
+  color:#fff;
+
+  font-size:14px;
+  font-weight:800;
+  cursor:pointer;
+  transition: background .15s ease, opacity .15s ease, transform .05s ease;
+}
+.btn-primary:hover{ background: var(--primary-hover); }
+.btn-primary:active{ transform: translateY(1px); }
+.btn-primary:disabled{ opacity:.6; cursor:not-allowed; }
+
+/* Success (verde) — AJUSTADO para que el tamaño “abrace” el texto */
+.btn-success{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+
+  /* clave para que no se corte */
+  white-space: nowrap;
+
+  /* padding cómodo para texto */
+  padding:10px 16px;
+
+  border-radius: var(--radius);
+  border:1px solid transparent;
+
+  background: var(--success);
+  color:#fff;
+
+  font-size:14px;
+  font-weight:800;
+
+  cursor:pointer;
+  transition: background .15s ease, opacity .15s ease, transform .05s ease;
+}
+.btn-success:hover{ background: var(--success-hover); }
+.btn-success:active{ transform: translateY(1px); }
+.btn-success:disabled{ opacity:.6; cursor:not-allowed; }
+
+/* Secondary (amarillo marca) */
+.btn-secondary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  white-space: nowrap;
+
+  padding:10px 14px;
+  border-radius: var(--radius);
+
+  border:1px solid transparent;
+  background: var(--bay-yellow);
+  color: var(--bay-black);
+
+  font-size:14px;
+  font-weight:800;
+
+  cursor:pointer;
+  transition: opacity .15s ease, transform .05s ease;
+}
+.btn-secondary:hover{ opacity:.92; }
+.btn-secondary:active{ transform: translateY(1px); }
+.btn-secondary:disabled{ opacity:.6; cursor:not-allowed; }
+
+/* Danger (rojo) */
+.btn-danger{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  white-space: nowrap;
+
+  padding:10px 14px;
+  border-radius: var(--radius);
+
+  border:1px solid transparent;
+  background: var(--danger);
+  color:#fff;
+
+  font-size:14px;
+  font-weight:800;
+
+  cursor:pointer;
+  transition: background .15s ease, opacity .15s ease, transform .05s ease;
+}
+.btn-danger:hover{ background: var(--danger-hover); }
+.btn-danger:active{ transform: translateY(1px); }
+.btn-danger:disabled{ opacity:.6; cursor:not-allowed; }
+
+/* Inputs */
+.input{
+  width:100%;
+  border:1px solid var(--border);
+  border-radius: var(--radius);
+  padding:10px 12px;
+  font-size:14px;
+  outline:none;
+  background:#fff;
+}
+.input:focus{
+  box-shadow: 0 0 0 3px rgba(244,180,0,.35);
+  border-color: rgba(244,180,0,.65);
+}
+
+.label{
+  display:block;
+  font-size:12px;
+  font-weight:900;
+  color: var(--text2);
+  margin-bottom:6px;
+}
+
+/* Chips */
+.chip{
+  display:inline-flex;
+  align-items:center;
+  border:1px solid var(--border);
+  border-radius:999px;
+  padding:6px 10px;
+  font-size:12px;
+  font-weight:900;
+  background: var(--bg2);
+  color: var(--text2);
+}
+
+/* Botones de estado (acciones) */
+.btn-status {
+  font-weight: 500 !important;/* equivalente a font-medium */
+  font-size: 12px;
+  letter-spacing: 0.2px;
 }
