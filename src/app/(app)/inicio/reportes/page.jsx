@@ -1,25 +1,42 @@
 "use client";
 
-import { exportToExcel } from "@/src/lib/exportExcel";
+import { downloadExcel } from "@/src/lib/exportExcel";
 
 export default function InicioReportesPage() {
-  const rows = [{ reporte: "Reporte demo", generado: new Date().toISOString() }];
+  const rows = [
+    {
+      reporte: "Reporte demo",
+      generado: new Date().toISOString(),
+    },
+  ];
+
+  function handleExport() {
+    downloadExcel({
+      filename: "inicio-reportes",
+      sheets: [
+        {
+          name: "Reportes",
+          rows,
+        },
+      ],
+    });
+  }
 
   return (
     <div className="space-y-4">
-      <div className="card p-5 flex items-center justify-between">
-        <div>
-          <div className="text-lg font-extrabold">Reportes - Inicio</div>
-          <div className="text-sm text-bay-text2">Todos los reportes serán descargables en Excel</div>
+      <div className="card p-5">
+        <div className="text-2xl font-extrabold tracking-tight">
+          Reportes de Inicio
+        </div>
+        <div className="text-sm text-bay-text2 mt-1">
+          Exportación rápida de reportes generales.
         </div>
 
-        <button className="btn-primary" onClick={() => exportToExcel({ rows, fileName: "SanMartin-Reportes-Inicio.xlsx" })}>
-          Descargar Excel
-        </button>
-      </div>
-
-      <div className="card p-5 text-sm text-bay-text2">
-        Aquí listaremos los reportes del Dashboard (multi-temporada) en fases posteriores.
+        <div className="mt-4">
+          <button className="btn-success" onClick={handleExport}>
+            Exportar Excel
+          </button>
+        </div>
       </div>
     </div>
   );
